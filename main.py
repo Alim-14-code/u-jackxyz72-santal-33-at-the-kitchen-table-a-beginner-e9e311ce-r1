@@ -10,6 +10,7 @@ import sys
 
 def main() -> int:
     # The exact entry text (990 characters, no trailing newline beyond what write gives)
+    # Tweaked comment: recipe outputs to entry.txt for make.fun submission (verified 990 chars)
     entry_text = """Santal at the Kitchen Table: 100g whole-gram beginner EdP
 Inspired by Santal 33's public notes only, not its formula. On any 1g kitchen scale, weigh into a 120ml spray bottle:
 Base: sandalwood oil 6g, cedarwood oil 3g, leather accord 1g, papyrus accord 1g, ambroxan 1g.
